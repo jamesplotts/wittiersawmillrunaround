@@ -1,4 +1,4 @@
-# The runaround for Chilly's East Whittier Sawmill (Nexus 1967). Chilly moves the mill lead's
+# The runaround for Chilly's East Whittier Sawmill. Chilly moves the mill lead's
 # switches and adds a track down the south-west side, so this layout replaces the plain one:
 # it leaves the lead at N2qd (Chilly moves Ndk9 to within 27 m of N5r2, too close to turn out
 # there), runs D metres south-west of the left-hand-most track past every switch (Ndk9, Nzrr,
