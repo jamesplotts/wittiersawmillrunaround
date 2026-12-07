@@ -13,7 +13,7 @@ A small track mod for Railroader 0.6 (Maintenance of Way). It adds a runaround t
 
 ## With Chilly's East Whittier Sawmill
 
-[Chilly's East Whittier Sawmill](https://www.nexusmods.com/railroader/mods/1967) moves the mill lead's switches and adds a track down its south-west side, right where the plain runaround runs. When it's installed, this mod uses a second layout that goes around all of its switches instead:
+**Chilly's East Whittier Sawmill** moves the mill lead's switches and adds a track down its south-west side, right where the plain runaround runs. When it's installed, this mod uses a second layout that goes around all of its switches instead:
 
 - The upper switch is on the lead at N2qd, about 85 m above where the plain layout leaves it. Chilly moves the first spur switch to within 27 m of N5r2, too close to turn out there.
 - It runs 4.5 m (track centers) south-west of the left-hand-most track, past every switch on the lead and Chilly's new left-hand track.
