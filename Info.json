@@ -1,8 +1,9 @@
 {
   "identifier": "jamesplotts/wittier-sawmill-runaround",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "name": "Whittier Saw Mill Runaround",
   "author": "jamesplotts",
+  "url": "https://github.com/jamesplotts/wittiersawmillrunaround",
   "description": "Adds a runaround track beside the Whittier Saw Mill lead, so a log train can run its engine around the cars without using the wye. With Chilly's East Whittier Sawmill installed, it uses a longer layout that runs around all of that mod's switches.",
   "dependencies": {
     "required": ["rr/game >=0.6.0"]
